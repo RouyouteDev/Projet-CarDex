@@ -219,3 +219,33 @@ header a{
     color: inherit;
     text-decoration: none;
 }
+
+@media screen and (max-width: 700px){
+    body {
+        min-height: 100dvh; /* unité relative du viewport*/
+        display: grid;
+        grid-template-columns: 1fr;
+        header{
+            grid-row: 1;
+        }
+    }
+    .carrousel{
+        position: inherit;
+        justify-content: center;
+        img{
+            width: 65%;
+        }
+    }
+    .txt-booster-disponible{
+        margin: 25% !important;
+    }
+    .phantom, .setting-txt, svg, .img-flag, .txt-recharge{
+        display: none;
+    }
+    .btns-carrouseld, .btns-carrouselg{
+        width: 40% !important;
+    }
+    .collection-title{
+        margin-bottom: 10%;
+    }
+}
