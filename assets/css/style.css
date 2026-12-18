@@ -190,3 +190,32 @@ header{
         width: 68%;
         text-align: left;
     }
+    
+    .card-country{
+        top: 58%;
+    }
+    .card-car-rarity{
+        top: 66%;
+    }
+    .card-booster{
+        top: 74%;
+    }
+    .card-booster-rarity{
+        top: 82%;
+    }
+
+    .card-country::before{
+        content: "Pays : ";
+    }
+    .card-car-rarity::before{ 
+        content: "Rareté : ";
+    }
+    .card-booster::before{
+        content: "Marque : ";
+    }
+}
+
+header a{
+    color: inherit;
+    text-decoration: none;
+}
