@@ -58,3 +58,192 @@ header{
         }
     }
 }
+
+
+.bg-container{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1;
+    grid-template-rows: 10fr 1fr;
+    main{
+        text-align: center;
+        max-height: 50vh;
+        .txt-recharge{
+            padding: 1rem;
+            background-color: var(--accent);
+            margin: 1rem 37%;
+            border-radius: 15px;
+        }
+        p.disabled{
+            cursor: not-allowed;
+            background-color: gray;
+        }
+        .txt-booster-disponible{
+            padding: 1rem 2rem;
+            background-color: var(--primary);
+            color: var(--secondary);
+            margin: 2rem 40%;
+            border-radius: 15px;
+            .available{
+                color: var(--accent);
+            }
+        }
+        .separateur{
+            height: 10vh;
+            background-repeat: repeat-x;
+            background-image: url("../imgs/separator.png");
+        }
+    }
+    footer{
+        background-color: var(--primary);
+        display: grid;
+        div{
+            padding: 1rem;
+        }
+        div:last-child{
+            border-color: var(--accent);
+            border-top-style:dashed;
+        }
+        .footer-img-dinoco{
+            position: absolute;
+            bottom: 4%;
+            transform: translateX(-140%);
+            transition: 5s ease-out;
+        }
+    }
+    background: linear-gradient(#17112a 45%, #5a2a4a 78%, #c9582f);
+}
+.gacha-button{
+    width: 10rem;
+    margin-bottom: 2%;
+}
+.booster-hidden{
+    display: none;
+}
+
+@media screen and(max-width: 760px){
+
+}
+.btns-carrouselg, .btns-carrouseld{
+    width: 5rem;
+}
+.carrousel{
+    margin: 0 24.5%;
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.collection-title{
+    color: var(--secondary);
+}
+
+.dispayresults{
+    position: absolute;
+    z-index: 5;
+    top: 13%;
+    left: 49%;
+    cursor: pointer;
+    background-image: url("../imgs/card.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    border-radius: 10px;
+    text-align: center;
+    color: var(--primary);
+    .card-stats{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+    p{
+        position: absolute;
+        font-size: 0.7rem;
+        line-height: 1.1;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    .card-car{
+        top: 10.6%;
+        left: 18%;
+        width: 64%;
+        height: 11%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.85rem;
+        white-space: normal;
+    }
+    .card-img{
+        position: absolute;
+        top: 25.6%;
+        left: 12.6%;
+        width: 72%;
+        height: 26%;
+        object-fit: cover;
+    }
+    .card-country, .card-car-rarity, .card-booster, .card-booster-rarity{
+        left: 16%;
+        width: 68%;
+        text-align: left;
+    }
+    .card-country{
+        top: 58%;
+    }
+    .card-car-rarity{
+        top: 66%;
+    }
+    .card-booster{
+        top: 74%;
+    }
+    .card-booster-rarity{
+        top: 82%;
+    }
+
+    .card-country::before{
+        content: "Pays : ";
+    }
+    .card-car-rarity::before{ 
+        content: "Rareté : ";
+    }
+    .card-booster::before{
+        content: "Marque : ";
+    }
+}
+
+header a{
+    color: inherit;
+    text-decoration: none;
+}
+
+@media screen and (max-width: 700px){
+    body {
+        min-height: 100dvh; /* unité relative du viewport*/
+        display: grid;
+        grid-template-columns: 1fr;
+        header{
+            grid-row: 1;
+        }
+    }
+    .carrousel{
+        position: inherit;
+        justify-content: center;
+        img{
+            width: 65%;
+        }
+    }
+    .txt-booster-disponible{
+        margin: 25% !important;
+    }
+    .phantom, .setting-txt, svg, .img-flag, .txt-recharge{
+        display: none;
+    }
+    .btns-carrouseld, .btns-carrouselg{
+        width: 40% !important;
+    }
+    .collection-title{
+        margin-bottom: 10%;
+    }
+}
