@@ -186,3 +186,62 @@ function modelRarity(){
     };
 };
 
+btns.forEach(selectBtn);
+
+function translateTimer(timer) {
+    let resM = 0;
+    let resS = 0;
+
+    while (timer >= 1000) {
+        if (timer >= 1000 * 60) {
+            resM += 1;
+            timer -= 1000 * 60;
+        }
+        else {
+            timer -= 1000;
+            resS += 1;
+        }
+    }
+    return [resM, resS];
+}
+
+setInterval(()=> {
+    cpt += 1000
+    let tempo = translateTimer(300000-cpt)
+    timer.textContent = `${tempo[0]}:${String(tempo[1]).padStart(2, "0")}`
+    if (tempo[0] === 0 && tempo[1] === 0){
+        if (openBooster < 10){
+            openBooster += 1
+            saveBooster() 
+        }
+        dispo.textContent = `${localStorage.getItem("openBooster")}`
+        cpt = 0
+    }
+}, 1000)
+
+const displaycollection = document.querySelector(".collection")
+const btnsG = document.querySelector(".btns-carrouselg")
+let collections = ["france", "allemagne", "italie", "royaume-uni", "suède", "espagne", "tchéquie", "états-unis", "japon", "corée du sud", "chine", "inde"]
+let index = 0
+btnsG.addEventListener("click", (event) =>{
+    index += 1
+    if (index >= collections.length){
+        index = 0
+    }
+    displaycollection.textContent = `${collections[index]}`
+    btns[0].dataset.collection = collections[index]
+})
+
+const btnsD = document.querySelector(".btns-carrouseld")
+btnsD.addEventListener("click", (event) =>{
+    index -= 1
+    if (index === -1){
+        index = collections.length-1
+    }
+    displaycollection.textContent = `${collections[index]}`
+    btns[0].dataset.collection = collections[index]
+})
+
+function displayLocalStorage(){
+    console.log(localStorage)
+}
