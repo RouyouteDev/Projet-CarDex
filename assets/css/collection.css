@@ -1,0 +1,170 @@
+
+header{
+    z-index: 10000;
+    .highlight-txt{
+        color: var(--accent);
+    }
+    background-color: var(--primary);
+    color: var(--secondary);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    text-align: center;
+    .img-flag{
+        margin: 1.5rem 0;
+        width: 5rem;
+    }
+    ul{
+        align-items: center;
+        li{
+            margin: 2rem 0;
+            padding: 1rem 2rem;
+            list-style-type: none;
+            border-radius: 15px;
+        }
+        li:nth-child(2){
+            margin-bottom: 1rem;
+            background-color: red;
+        }
+        li:first-child{
+            background-color: transparent;
+        }
+    }
+    .settings{
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        svg{
+            width: 2.5rem;
+        }
+    }
+}
+.bg-container.collection-page {
+    min-height: 100dvh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.bg-container.collection-page main {
+    max-height: none;
+    padding-bottom: 4rem;
+}
+
+.collection-page .carrousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1rem auto;
+    max-width: 600px;
+    padding: 0 1rem;
+}
+
+.collection-page .carrousel img {
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.collection-info {
+    margin: 0.5rem 0 1rem;
+    text-align: center;
+}
+
+.brand-title {
+    color: var(--accent);
+    margin: 2rem 0 1rem;
+}
+
+.brand-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+    justify-content: center;
+    gap: 1.25rem;
+    padding: 0 1.5rem;
+}
+
+.collection-card.dispayresults {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    max-width: 12rem;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    justify-self: center;
+    cursor: default;
+}
+
+.collection-card.owned {
+    background-image: url("../imgs/face-carte.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.collection-card.locked {
+    filter: grayscale(1) brightness(0.45);
+}
+
+.card-count {
+    position: absolute;
+    top: -0.6rem;
+    right: -0.6rem;
+    min-width: 1.6rem;
+    padding: 0.2rem;
+    border-radius: 15px;
+    background-color: var(--primary);
+    color: var(--accent);
+    font-size: 0.8rem;
+}
+
+footer {
+    position: relative;
+    z-index: 9999;
+}
+
+main {
+    margin-bottom: 3rem;
+}
+
+@media screen and (max-width: 700px) {
+    .phantom, .setting-txt, footer#footer {
+        display: none;
+    }
+
+    header {
+        text-align: center;
+        justify-content: space-around;
+        padding: 0.5rem 0.75rem;
+        align-items: center;
+    }
+
+    nav ul{
+        display: grid;
+        grid-template-columns:1fr ;
+    }
+    nav ul li {
+        margin: 0.25rem;
+        font-size: 0.9rem;
+    }
+
+    .collection-page .carrousel {
+        gap: 0.5rem;
+        font-size: 0.95rem;
+    }
+
+    .brand-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.85rem;
+        padding: 0 0.75rem;
+    }
+
+    .bg-container.collection-page {
+        overflow-y: auto;
+    }
+}
+
+main{
+    background-color: red;
+}

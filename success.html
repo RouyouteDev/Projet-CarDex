@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarDex - Succès</title>
+    <link rel="stylesheet" href="./assets/css/succes.css">
+    <script defer src="./assets/js/easterEGG.js"></script>
+    <script defer src="./assets/js/success.js"></script>
+</head>
+<body class="page-success">
+    <header>
+        <h1>Car<span class="highlight-txt">Dex</span></h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Paquet</a></li>
+                <li><a href="collection.html">Collection</a></li>
+                <li class="active"><a href="success.html">Succès</a></li>
+                <li class="phantom"><!-- Echanges--></li>
+                <li class="phantom"><!-- Marché--></li>
+            </ul>
+        </nav>
+        <img class="img-flag" src="./assets/imgs/flags.png" alt="flags" title="flags">
+        <div class="settings">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Paramètres" xmlns:c2pa="http://c2pa.org/manifest">
+                <path fill="currentColor" fill-rule="evenodd" d="M42.72 15.76 L44.52 5.34 L55.48 5.34 L57.28 15.76 A35 35 0 0 1 69.06 20.65 L69.06 20.65 L77.70 14.54 L85.46 22.30 L79.35 30.94 A35 35 0 0 1 84.24 42.72 L84.24 42.72 L94.66 44.52 L94.66 55.48 L84.24 57.28 A35 35 0 0 1 79.35 69.06 L79.35 69.06 L85.46 77.70 L77.70 85.46 L69.06 79.35 A35 35 0 0 1 57.28 84.24 L57.28 84.24 L55.48 94.66 L44.52 94.66 L42.72 84.24 A35 35 0 0 1 30.94 79.35 L30.94 79.35 L22.30 85.46 L14.54 77.70 L20.65 69.06 A35 35 0 0 1 15.76 57.28 L15.76 57.28 L5.34 55.48 L5.34 44.52 L15.76 42.72 A35 35 0 0 1 20.65 30.94 L20.65 30.94 L14.54 22.30 L22.30 14.54 L30.94 20.65 A35 35 0 0 1 42.72 15.76 Z M36 50 a14 14 0 1 0 28 0 a14 14 0 1 0 -28 0Z"/>
+            </svg>
+            <p class="setting-txt">Paramètres</p>
+        </div>
+    </header>
+
+    <div class="bg-container">
+        <main class="success-main" id="success-main">
+            <section class="success-header">
+                <div class="separateur"></div>
+                <h2>Mes <span class="highlight-txt">Succès</span></h2>
+                <div class="success-global-progress">
+                    <p>Progression globale : <span class="highlight-txt">0 / 5</span></p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 40%;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="success-grid">
+                <article class="success-card unlocked">
+                    <div class="success-info">
+                        <h3>Premier tour de piste</h3>
+                        <p>Ouvrir votre tout premier paquet.</p>
+                        <div class="progress-bar small">
+                            <div class="progress-fill" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                    <span class="success-status succes1">0 / 1</span>
+                </article>
+
+                <!-- <article class="success-card unlocked">
+                    <div class="success-info">
+                        <h3>Cocorico</h3>
+                        <p>Obtenir votre première voiture de la collection France.</p>
+                        <div class="progress-bar small">
+                            <div class="progress-fill" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                    <span class="success-status sucess2">0 / 1</span>
+                </article> -->
+
+                <article class="success-card locked">
+                    <div class="success-info">
+                        <h3>Collectionneur en herbe</h3>
+                        <p>Ouvrir 10 paquets au total.</p>
+                        <div class="progress-bar small">
+                            <div class="progress-fill" style="width: 30%;"></div>
+                        </div>
+                    </div>
+                    <span class="success-status success3">0 / 10</span>
+                </article>
+
+                <article class="success-card locked">
+                    <div class="success-info">
+                        <h3>Chasseur de raretés</h3>
+                        <p>Obtenir 5 voitures de rareté Épique ou Légendaire.</p>
+                        <div class="progress-bar small">
+                            <div class="progress-fill" style="width: 20%;"></div>
+                        </div>
+                    </div>
+                    <span class="success-status succes4">0 / 5</span>
+                </article>
+
+                <article class="success-card locked">
+                    <div class="success-info">
+                        <h3>Roi de la route</h3>
+                        <p>Trouver l'easter egg caché sur le site.</p>
+                        <div class="progress-bar small">
+                            <div class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                    <span class="success-status succes5">0 / 1</span>
+                </article>
+            </section>
+        </main>
+        
+        <footer>
+            <div></div>
+            <div>
+                <img src="assets/imgs/dinocoking.png" class="footer-img-dinoco" width="100" height="50" alt="dinocoking" title="dinocoking">
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
